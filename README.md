@@ -1,3 +1,5 @@
+<img src="assets/preview" alt="foto do começo da pagina" />
+
 # SonoAlinhado — Página de Vendas Mobile-First
 
 Página de vendas (carta de vendas visual) para um travesseiro ortopédico, desenvolvida como **projeto de portfólio de e-commerce**. É um conceito/protótipo: a loja, os preços e as avaliações são fictícios, criados para demonstrar estrutura de página de produto, UX mobile e técnicas de conversão.

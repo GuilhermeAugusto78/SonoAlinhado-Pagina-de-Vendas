@@ -1,4 +1,4 @@
-<img src="assets/preview" alt="foto do começo da pagina" />
+<img src="assets/preview.png" alt="foto do começo da pagina" />
 
 # SonoAlinhado — Página de Vendas Mobile-First
 
